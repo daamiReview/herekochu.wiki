@@ -1,1 +1,1 @@
-This is a how you collaborate and work in a community. You build you learn, make mistake and fight. Do what you can and fall when you can rather than dream, regret and sit
+This is a how you collaborate and work in a community. You build you learn, make mistake and fight. Do what you can and fall when you can rather than dream, regret, shit and sit 
