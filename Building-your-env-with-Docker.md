@@ -50,7 +50,7 @@ jekyll server --watch
 Now go to your browser and put http://localhost:4000 you should have your site running changing any value to your code should reflect on the website.
 
 ### Review deployment
-Can work on the new branch that has been checkout from the master branch. As per the developer mentality do check your code in your code before pushing to minimize the amount of bugs mainly because ** AS WE ARE USING FREE TOOLS THE AMOUNT OF BUILD PER MONTH IS LIMITED **
+Can work on the new branch that has been checkout from the master branch. As per the developer mentality do check your code in your code before pushing to minimize the amount of bugs mainly because **AS WE ARE USING FREE TOOLS THE AMOUNT OF BUILD PER MONTH IS LIMITED**
 ``` bash
 git checkout -b new_branch
 git pull 
