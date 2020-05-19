@@ -34,6 +34,6 @@ While the approve process is going on Github Action will pull the code and pass 
 Once reviewed and build process is complete. The code is ready to be merged. This process is automated with [mergify](https://mergify.io/) tool. This should auto merge the Pull request and delete the branch.
 
 ### Continous deploy
-Once the code is merged to the **master** branch netlify picks up the code and builds it to publish it to our [production website](https://herekochau.netlify.app/)
+Once the code is merged to the **master** branch netlify picks up the code and builds it to publish it to our [production website](https://www.daamireview.com)
 
 For the development branch vercel picks up the code and publishes it to the [development website](https://herekochu.now.sh/)
