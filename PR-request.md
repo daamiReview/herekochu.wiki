@@ -14,3 +14,7 @@ To merge the PR request we do have some requirement in place.
 [[images/Screen Shot 2020-05-29 at 9.33.03 AM.png]]
 * Once the deployment looks good than go through all the build check and see if almost all of them are passing
 **Then only provide the approval**
+
+
+## Responsibility
+As the saying goes **With great power, comes great responsibility.** .Be responsible and check before you commit.
