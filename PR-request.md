@@ -1,0 +1,11 @@
+# Pull Request
+This is a guideline for managing PR request for our project. The project is a fun collaborative work where we encourage everyone to look, learn and work on the site/code as per their interest and understanding.As stated in our [System Architect document](https://github.com/jungeebah/herekochu/wiki/System-Architecture) we do protect our master by limiting everyone's ability to push changes directly. To publish our code to the master we do require a [Pull Request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) to be generated,reviewed and then merged. 
+
+## PR request merge procedure
+To merge the PR request we do have some requirement in place.
+* Need to be approved by at least 1 reviewer.
+* Need to pass the build phase
+* Mergify approves the merge request once above two process is finalized 
+
+## Things to watch
+* Every PR request gets deployed to a new environment so do check the deployment before providing an approval 
