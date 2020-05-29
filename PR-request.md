@@ -17,4 +17,4 @@ To merge the PR request we do have some requirement in place.
 
 
 ## Responsibility
-As the saying goes **With great power, comes great responsibility.** .Be responsible and check before you commit.
+As the saying goes **With great power, comes great responsibility.** .Be responsible and check before you commit and approve.
