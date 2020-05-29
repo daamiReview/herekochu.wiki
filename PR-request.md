@@ -8,7 +8,8 @@ To merge the PR request we do have some requirement in place.
 * Mergify approves the merge request once above two process is finalized 
 
 ## Things to watch
-* Make a habit to go through what is change by 
+* Make a habit to go through what is change by looking through files changed tab. Do make a comment if something you don't understand. Codes are read more than written **this is how you learn coding**
+[[images/item_changed.png]]
 * Every PR request gets deployed to a new environment so do check the deployment before providing an approval. As per the image below
 [[images/Screen Shot 2020-05-29 at 9.33.03 AM.png]]
 * Once the deployment looks good than go through all the build check and see if almost all of them are passing
