@@ -1,0 +1,21 @@
+# Weekly Meeting Minutes - 6/7/2020
+
+1. Site logo: Previous logo was not satisfactory, logo needs to be more simple and improvised. Since, Bj don’t have time to contribute to the team, Roshan dai to take charge of logo design.
+
+2. Contact image update: Since Contact page is accessed rarely, story has been added to ‘Backburner’.
+
+3. Template email for first time subscriber:  Change “Namaskar” to “Namaste” - Approved.
+
+4. Movie review template: Latest template has been added for “Tumbad”, description has been added in the work item. Please refer to work item for more details.
+
+5. Movie review display page: We had a conclusion to reduce the image size by 10-20% in portrait mode, landscape mode looks good. We will have image/poster with title for every movie.
+
+6. Create page for each Nav button: Tile to be reduced to 150px or less to ensure more options are visible to the user.  Coloring to be decide based on the Genre. i.e. Horror to be dark, Comedy to be light color (in the future once we have full fledge genre).
+
+7. Meeting Structure: “Weekly Review” tag will be added for discussion topic and weekly meeting will be conducted based on the Weekly Review tag as a meeting agenda. 
+
+8. By next Sunday, every member should submit 5 movie reviews except Bijen. 
+
+9. Disqus - will not to be used for the website. 
+
+10. Contact page: Formatting and styling of the page needs to be updated, update website description to be shorter and convincing and every team should not have bio of not more than 4 lines.
