@@ -42,6 +42,9 @@ Use the deployment branch for this task as the master branch has stripped down v
 git checkout -b deployment
 git pull 
 docker pull jekyll/jekyll
+## for windows
+docker run -it -v ${pwd}:/srv/jekyll --name mero_server -p 4000:4000 jekyll/jekyll /bin/bash
+### for linux based
 docker run -it -v $(pwd):/srv/jekyll --name mero_server -p 4000:4000 jekyll/jekyll /bin/bash
 # you should get into a shell now which will look like bash-5.0#
 bundle install
