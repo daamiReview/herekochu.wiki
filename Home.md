@@ -15,4 +15,11 @@ call the image in your page as
 ```bash
 [[images/the_image_name_with_extension]]
 ```
+
+to update the link
+```
+ git remote rm origin
+ git remote add origin git@github.com:daamiReview/herekochu.git
+ git remote -v
+```
 [Article to help](https://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html)
